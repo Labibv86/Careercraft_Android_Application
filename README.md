@@ -1,4 +1,4 @@
-# CareerCraft — Android Freelancing Platform
+# CareerCraft: Android Freelancing Platform
 
 A full-stack Android freelancing marketplace that connects clients with freelancers through an ML-powered career discovery system. Supports dual user roles, smart job matching, contract management, and a dummy payment gateway.
 
